@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>testtt</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <canvas id="fireworks"></canvas>
+
+<div class="container">
+
+  <!-- العد التنازلي -->
+  <div id="countdown-screen" class="screen">
+  <div class="year">2027</div>
+  <div class="new-year">NEW YEAR</div>
+  <h1>العد التنازلي</h1>
+  <div class="countdown">
+    <div class="time-box"><span id="days">00</span><small>يوم</small></div>
+    <div class="time-box"><span id="hours">00</span><small>ساعة</small></div>
+    <div class="time-box"><span id="minutes">00</span><small>دقيقة</small></div>
+    <div class="time-box"><span id="seconds">00</span><small>ثانية</small></div>
+  </div>
+  <p class="subtitle">الهدية هتتفتح ليلة 31 ديسمبر الساعة 12</p>
+</div>
+
+  <!-- الظرف -->
+<div id="newyear-screen" class="screen hidden">
+  <h1 class="happy">Happy New Year</h1>
+  <p class="name">Jana</p>
+  <button id="open-envelope-btn" class="btn">Open the gift</button>
+</div>  
+<div id="envelope-screen" class="screen hidden">
+    <h2>To Jana</h2>
+    <div class="envelope" id="envelope">
+<div class="paper"></div>
+<div class="front"></div>
+      <div class="seal"><span>✱</span><span>✱</span></div>
+    </div>
+    <p class="hint">Tap the envelope</p>
+  </div>
+
+  <!-- الجواب -->
+  <div id="letter-screen" class="screen hidden">
+    <div class="letter">
+      <svg class="gift-bow" viewBox="0 0 100 100">
+        <path d="M28 0H52L100 48V72Z" fill="#8f2740" stroke="#d4af37"/>
+        <g transform="translate(70 30) rotate(45)" fill="#a3304b" stroke="#d4af37" stroke-width="0.8">
+          <path d="M-3 3L-14 29L-7 25L-2 31L2 4Z"/>
+          <path d="M3 3L14 29L7 25L2 31L-2 4Z"/>
+          <path d="M0 0C-8-18-30-17-28 0C-30 17-8 16 0 0Z"/>
+          <path d="M0 0C8-18 30-17 28 0C30 17 8 16 0 0Z"/>
+          <rect x="-6" y="-7" width="12" height="14" rx="5"/>
+        </g>
+      </svg>
+      <h2>For you</h2>
+      <p class="letter-text">
+        جني،<br><br>
+       مقضناش وقت طويل مع بعض اوي بس كنت مبسوط اوي و انتي معايا طول الوقت بجد.<br><br>
+        يارب نفضل مع بعض علي طول و نبقي سوا جمب بعض علي طول يا جنجونتي يارب.<br><br>
+        السنة الجاية عندي ليها خطط كتير، وإنتي في كل واحدة منهم بحبك اوي اوي اوي و بموت فيكي.<br><br>
+        ايبو
+      </p>
+      <button id="show-memories-btn" class="btn">Memories</button>
+    </div>
+  </div>
+
+  <!-- الذكريات -->
+  <div id="memories-screen" class="screen hidden">
+    <h2>Memories</h2>
+    <div class="photos">
+      <div class="polaroid">
+        <img src="https://i.postimg.cc/RFKpzMw9/Whats-App-Image-2026-12-25-at-2-59-26-PM.jpg" alt="">
+        <p>12/12</p>
+      </div>
+      <div class="polaroid">
+        <img src="https://i.postimg.cc/zX4LyWMN/Whats-App-Image-2026-12-25-at-2-59-25-PM-(2).jpg" alt="">
+        <p>12/12</p>
+      </div>
+ <div class="polaroid">
+        <video src="https://files.catbox.moe/zutmgw.mp4" autoplay muted loop playsinline></video>
+        <p></p>
+      </div>
+<div class="polaroid">
+  <img src="https://i.postimg.cc/HnRL7D6V/Whats-App-Image-2026-12-25-at-2-59-25-PM-(1).jpg" alt="">
+  <p></p>
+</div>
+      <div class="polaroid">
+        <video src="https://files.catbox.moe/mbfzdp.mp4" autoplay muted loop playsinline></video>
+        <p></p>
+      </div>
+    </div>
+  </div>
+
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
