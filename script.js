@@ -91,28 +91,3 @@ for (let i = 0; i < 80; i++) {
   s.style.cssText = `width:${size};height:${size};left:${Math.random() * 100}%;animation-duration:${time}s;animation-delay:-${Math.random() * time}s`;
   document.body.prepend(s);
 }
-// حبل النور
-const lightStyle = document.createElement("style");
-lightStyle.textContent = `
-.lights { position: relative; height: 55px; margin: 0 10px; }
-.lights::before { content: ""; position: absolute; left: 0; right: 0; top: 0;
-  height: 25px; border-bottom: 2px solid #c9a24b99; border-radius: 0 0 50% 50%; }
-.lights span { position: absolute; width: 12px; height: 16px; margin-left: -6px;
-  border-radius: 50%; background: var(--c); animation: blink 1.6s ease-in-out infinite; }
-@keyframes blink {
-  0%, 100% { opacity: 1; box-shadow: 0 0 10px 3px var(--c);
-    transform: rotate(8deg); }
-  50% { opacity: 0.35; box-shadow: none; transform: rotate(-8deg); }
-}`;
-document.head.appendChild(lightStyle);
-
-const lights = document.createElement("div");
-lights.className = "lights";
-const colors = ["#ff9fb8", "#ffe08a", "#ffd0dc"];
-for (let i = 0; i <= 8; i++) {
-  const x = i / 4 - 1;
-  const bulb = document.createElement("span");
-  bulb.style.cssText = `left:${i * 12.5}%;top:${Math.sqrt(1 - x * x) * 23}px;--c:${colors[i % 3]};animation-delay:${(i % 3) * 0.5}s`;
-  lights.appendChild(bulb);
-}
-document.querySelector(".photos").before(lights);
